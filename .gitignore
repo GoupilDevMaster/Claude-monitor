@@ -1,0 +1,12 @@
+# .NET build outputs
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# Logs
+*.log
+
+# Publish
+publish/

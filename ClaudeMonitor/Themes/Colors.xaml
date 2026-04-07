@@ -1,0 +1,35 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <!-- Background -->
+    <Color x:Key="BgWindowColor">#1A1A1A</Color>
+    <Color x:Key="BgCardColor">#242424</Color>
+    <Color x:Key="BgHoverColor">#2E2E2E</Color>
+    <Color x:Key="BorderColor">#333333</Color>
+
+    <!-- Text -->
+    <Color x:Key="TextMainColor">#E0E0E0</Color>
+    <Color x:Key="TextMutedColor">#888888</Color>
+
+    <!-- Status dots -->
+    <Color x:Key="DotIdleColor">#555555</Color>
+    <Color x:Key="DotRunningColor">#3FB950</Color>
+    <Color x:Key="DotQuestionColor">#D29922</Color>
+
+    <!-- Badge backgrounds -->
+    <Color x:Key="BadgeBgIdleColor">#2A2A2A</Color>
+    <Color x:Key="BadgeBgRunningColor">#1A3A1F</Color>
+    <Color x:Key="BadgeBgQuestionColor">#3A2E10</Color>
+
+    <!-- Brushes -->
+    <SolidColorBrush x:Key="BgWindowBrush"   Color="{StaticResource BgWindowColor}"/>
+    <SolidColorBrush x:Key="BgCardBrush"     Color="{StaticResource BgCardColor}"/>
+    <SolidColorBrush x:Key="BgHoverBrush"    Color="{StaticResource BgHoverColor}"/>
+    <SolidColorBrush x:Key="BorderBrush"     Color="{StaticResource BorderColor}"/>
+    <SolidColorBrush x:Key="TextMainBrush"   Color="{StaticResource TextMainColor}"/>
+    <SolidColorBrush x:Key="TextMutedBrush"  Color="{StaticResource TextMutedColor}"/>
+    <SolidColorBrush x:Key="DotIdleBrush"    Color="{StaticResource DotIdleColor}"/>
+    <SolidColorBrush x:Key="DotRunningBrush" Color="{StaticResource DotRunningColor}"/>
+    <SolidColorBrush x:Key="DotQuestionBrush" Color="{StaticResource DotQuestionColor}"/>
+
+</ResourceDictionary>
